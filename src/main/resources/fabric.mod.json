@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "mc-websocket",
+    "version": "${version}",
+    "name": "MC WebSocket",
+    "description": "Sends player, block, entity, and inventory data via WebSocket",
+    "authors": ["Author"],
+    "contact": {},
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "com.example.mcwebsocket.McWebSocketMod"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": "~1.21",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
